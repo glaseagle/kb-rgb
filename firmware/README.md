@@ -1,6 +1,7 @@
-# KB RGB Custom Firmware for CXT Studio 12E4
+# KB RGB Custom Firmware for CXT Studio
 
-Adds per-key RGB control via raw HID. No VIA/VIA-C dependency.
+Adds per-key RGB control, EEPROM-backed key/encoder action macros, and a raw HID
+protocol for the kb_rgb Python GUI. No VIA/VIA-C dependency.
 
 ## Prerequisites
 
@@ -14,19 +15,20 @@ Adds per-key RGB control via raw HID. No VIA/VIA-C dependency.
 2. Copy the keymap files into the QMK source tree:
 
 ```
-mkdir qmk_firmware/keyboards/cxt_studio/12e4/keymaps/kb_rgb
-cp keymap.c  qmk_firmware/keyboards/cxt_studio/12e4/keymaps/kb_rgb/
-cp rules.mk  qmk_firmware/keyboards/cxt_studio/12e4/keymaps/kb_rgb/
+mkdir qmk_firmware/keyboards/cxt_studio/keymaps/kb_rgb
+cp keymap.c  qmk_firmware/keyboards/cxt_studio/keymaps/kb_rgb/
+cp config.h  qmk_firmware/keyboards/cxt_studio/keymaps/kb_rgb/
+cp rules.mk  qmk_firmware/keyboards/cxt_studio/keymaps/kb_rgb/
 ```
 
 3. Compile:
 
 ```bash
-qmk compile -kb cxt_studio/12e4 -km kb_rgb
+qmk compile -kb cxt_studio -km kb_rgb
 ```
 
 The output file will be something like:
-`qmk_firmware/cxt_studio_12e4_kb_rgb.hex`
+`qmk_firmware/cxt_studio_kb_rgb.hex`
 
 ## Flashing
 
@@ -40,7 +42,7 @@ The output file will be something like:
 
 ### Method 2: Compile + flash in one step
 ```bash
-qmk flash -kb cxt_studio/12e4 -km kb_rgb
+qmk flash -kb cxt_studio -km kb_rgb
 ```
 Then put the keyboard into bootloader mode when prompted.
 
