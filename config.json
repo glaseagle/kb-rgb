@@ -1,0 +1,200 @@
+{
+  "keyboard": {
+    "name": "CXT Labs CXT 12E4 D&M",
+    "vid": 22356,
+    "pid": 50177,
+    "packet_size": 32
+  },
+  "layer_hotkeys": {
+    "_note": "Key names: https://pynput.readthedocs.io/en/latest/keyboard.html",
+    "rules": []
+  },
+  "macros": [
+    "", "", "", "", "",
+    "", "", "", "", "",
+    "", "", "", "", "",
+    "", "", "", "", ""
+  ],
+  "profiles": [
+    {
+      "name": "Base",
+      "hue": 170,
+      "sat": 255,
+      "brightness": 200,
+      "effect": 1,
+      "actions": {
+        "keys": [
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0}
+        ],
+        "encoders": [
+          {
+            "cw":    {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "ccw":   {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "click": {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0}
+          },
+          {
+            "cw":    {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "ccw":   {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "click": {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0}
+          },
+          {
+            "cw":    {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "ccw":   {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "click": {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0}
+          },
+          {
+            "cw":    {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "ccw":   {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "click": {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0}
+          }
+        ]
+      }
+    },
+    {
+      "name": "Layer 1",
+      "hue": 0,
+      "sat": 255,
+      "brightness": 200,
+      "effect": 1,
+      "actions": {
+        "keys": [
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0}
+        ],
+        "encoders": [
+          {
+            "cw":    {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "ccw":   {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "click": {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0}
+          },
+          {
+            "cw":    {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "ccw":   {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "click": {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0}
+          },
+          {
+            "cw":    {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "ccw":   {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "click": {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0}
+          },
+          {
+            "cw":    {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "ccw":   {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "click": {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0}
+          }
+        ]
+      }
+    },
+    {
+      "name": "Layer 2",
+      "hue": 85,
+      "sat": 255,
+      "brightness": 200,
+      "effect": 1,
+      "actions": {
+        "keys": [
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0}
+        ],
+        "encoders": [
+          {
+            "cw":    {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "ccw":   {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "click": {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0}
+          },
+          {
+            "cw":    {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "ccw":   {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "click": {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0}
+          },
+          {
+            "cw":    {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "ccw":   {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "click": {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0}
+          },
+          {
+            "cw":    {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "ccw":   {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "click": {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0}
+          }
+        ]
+      }
+    },
+    {
+      "name": "Layer 3",
+      "hue": 43,
+      "sat": 255,
+      "brightness": 200,
+      "effect": 1,
+      "actions": {
+        "keys": [
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+          {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0}
+        ],
+        "encoders": [
+          {
+            "cw":    {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "ccw":   {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "click": {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0}
+          },
+          {
+            "cw":    {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "ccw":   {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "click": {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0}
+          },
+          {
+            "cw":    {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "ccw":   {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "click": {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0}
+          },
+          {
+            "cw":    {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "ccw":   {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0},
+            "click": {"type": 0, "modifier": 0, "keycode": 0, "macro_idx": 0}
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+hid
+pynput
+pystray
+Pillow
